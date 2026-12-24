@@ -1,6 +1,6 @@
 # Week 3 — Data Engineering with Apache Airflow · UrbanCart Retail
 
-**GitHub repository:** `<paste the link to your public repository here>`
+**GitHub repository:** https://github.com/AsilbekAsqarov17/UrbanCart_Week3
 
 ## About this solution
 
